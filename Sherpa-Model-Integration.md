@@ -64,7 +64,7 @@ And check the model sum:
 calc_model_sum2d()
 1.1170283260300071
 ```
-The sum of the pixels is not correct. We change the ``dstype`` of the workspace to ``DataIMGInt``:
+The sum of the pixels does not correspond to the integral. We change the ``dstype`` of the workspace to ``DataIMGInt``:
 ```python
 dataspace2d((10, 10), dstype=DataIMGInt)
 calc_model_sum2d()
