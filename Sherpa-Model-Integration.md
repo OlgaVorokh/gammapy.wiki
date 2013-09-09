@@ -39,7 +39,7 @@ calc_model_sum()
 1.0568956079149954
 ```
 
-This time the model is not integrated, resulting in an incorrect value of the integral.
+This time the model is not integrated, resulting in an incorrect value of the integral. But all in all the behaviour is as expected.
 
 ### 2D Dataspace
 We create a ``dataspace2d`` and check its default type:
@@ -70,4 +70,14 @@ dataspace2d((10, 10), dstype=DataIMGInt)
 calc_model_sum2d()
 ValueError: model evaluation failed
 ```
-The same happends when ``dstype`` is set to ``Data2DInt``.
+The same happends when ``dstype`` is set to ``Data2DInt``. A short test revealed that it works e.g. with a
+`polynom2d` model, which can be integrated analytically. 
+
+**Note:**
+After contacting the Sherpa Help Desk it turned out that this seems to be a bug, which will be fixed at the earliest with the new Ciao release in December.
+
+# PSF Computation and Convolution
+To find out how the PSF is handled in Sherpa, we consider a test case with a point source and a Gaussian PSF
+model. Interesting questions are again, if the PSF is integrated over the bins and if the position of the point source is maybe shifted due to the PSF convolution.
+ 
+
