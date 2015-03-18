@@ -1,4 +1,8 @@
-Gammapy is a very young and unfinished package ... there's a lot to do and as briefly advertised [here](https://github.com/astropy/astropy/wiki/Google-Summer-of-Code-2015-Project-Ideas#contribute-gamma-ray-data-analysis-methods-to-gammapy) we offer different projects for GSoC 2015.
+Gammapy is a very young and unfinished package ... there's a lot to do and as briefly advertised [here](https://github.com/astropy/astropy/wiki/Google-Summer-of-Code-2015-Project-Ideas#contribute-gamma-ray-data-analysis-methods-to-gammapy) we offer three different projects for GSoC 2015:
+
+* source detection
+* spectra
+* background modeling
 
 If you're interested please email [Christoph Deil](https://github.com/cdeil) ... here's some basic description and reference papers on the methods we'd like to see implemented.
 
