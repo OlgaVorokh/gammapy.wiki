@@ -10,8 +10,22 @@ On this page we gather commands / tips to hack on Sherpa.
 * Use conda: http://conda.pydata.org/docs/
 * Sherpa install instructions: https://github.com/sherpa/sherpa/blob/master/README.md
 
+## One-time setup
 
+This will set up a Conda environment called `sherpa-dev`:
 
     $ conda config --add channels https://conda.binstar.org/sherpa
     $ conda install sherpa
+    $ conda create -n sherpa-dev sherpa ipython-notebook matplotlib astropy
+    $ git clone 
 
+You can have other Conda environents with Sherpa, e.g. a separate "production" environment called `sherpa` or `sherpa-stable` for science analyses.
+
+## Hack on Sherpa
+
+    $ source activate sherpa-dev
+    $ which sherpa
+    $ sherpa_test
+    $ which python
+    $ python -c 'import sherpa; sherpa.test()'
+    $ source deactivate
