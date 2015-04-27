@@ -7,5 +7,11 @@ Getting started with Sherpa development can be tricky because it has a lot of C 
 
 On this page we gather commands / tips to hack on Sherpa.
 
-# Setup
+* Use conda: http://conda.pydata.org/docs/
+* Sherpa install instructions: https://github.com/sherpa/sherpa/blob/master/README.md
+
+
+
+    $ conda config --add channels https://conda.binstar.org/sherpa
+    $ conda install sherpa
 
