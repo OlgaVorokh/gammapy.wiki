@@ -31,3 +31,14 @@ You can have other Conda environents with Sherpa, e.g. a separate "production" e
     $ which python
     $ python -c 'import sherpa; sherpa.test()'
     $ source deactivate
+
+## Build and test
+
+These commands almost work for me (Christoph) on my Mac with Macports:
+
+    $ export PYTHON=python2.7
+    $ $PYTHON setup.py build
+    $ $PYTHON setup.py test
+
+There's still some issue building the `sherpa.utils._psf` extension.
+https://gist.github.com/cdeil/374eec10ee7f473208b6
