@@ -34,11 +34,8 @@ You can have other Conda environents with Sherpa, e.g. a separate "production" e
 
 ## Build and test
 
-These commands almost work for me (Christoph) on my Mac with Macports:
+As of now (tried 2015-10-08) the Sherpa master version just works with Macports Python 2.7 for me:
 
-    $ export PYTHON=python2.7
-    $ $PYTHON setup.py build
-    $ $PYTHON setup.py test
-
-There's still some issue building the `sherpa.utils._psf` extension.
-https://gist.github.com/cdeil/374eec10ee7f473208b6
+    $ python2.7 setup.py install --user
+    $ cd /tmp
+    $ sherpa_test
