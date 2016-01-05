@@ -1,0 +1,1 @@
+[Gammapy](https://gammapy.readthedocs.org/en/latest/) is a community-developed, open-source Python package for gamma-ray astronomy. You can read a bit about it [here](https://gammapy.readthedocs.org/en/latest/about.html).
