@@ -1,111 +1,27 @@
-# GSoC 2016 with Gammapy?
+Gammapy is a very young and unfinished package ... there's a lot to do and as briefly advertised [here](https://github.com/astropy/astropy/wiki/Google-Summer-of-Code-2015-Project-Ideas#contribute-gamma-ray-data-analysis-methods-to-gammapy) we offer three different projects for GSoC 2015:
 
-[Gammapy](https://gammapy.readthedocs.org/en/latest/) is a community-developed,
-open-source Python package for gamma-ray astronomy. You can read more about it
-[here](https://gammapy.readthedocs.org/en/latest/about.html).
+* source detection
+* spectra
+* background modeling
 
-For [Google summer of code
-(GSoC)](https://developers.google.com/open-source/gsoc/) 2016 we are looking for
-students with scientific Python skills (Python, Numpy, Scipy, Astropy) and / or
-web development skills (HTML, CSS, JavaScript,
-[Flask](http://flask.pocoo.org/)). For some (but not all) of the projects we'd
-like to do a background in astronomy or data analysis or statistics is required.
+If you're interested please email [Christoph Deil](https://github.com/cdeil) ... here's some basic description and reference papers on the methods we'd like to see implemented.
 
-You should be generally interested in gamma-ray astronomy, data analysis and
-visualisation, and good at remote collaboration (we use weekly or bi-weekly
-Google hangouts and otherwise Github, Slack and email). Also, we're trying to
-produce production-quality code in Gammapy. That means that just implementing
-the core functionality is only part of the job. You have to be willing to spend
-a lot of time on writing tests, documentation and going through code review
-iterations before your pull requests are merged.
+# Source detection
 
-Please read over this page, and if one of those project ideas sounds interesting
-to you, email [Christoph](https://github.com/cdeil) or the [Gammapy mailing
-list](https://groups.google.com/forum/#!forum/gammapy).
+The [gammapy.detect](https://gammapy.readthedocs.org/en/latest/detect/index.html) package currently already contains the [Stewart (2009)](http://adsabs.harvard.edu/abs/2009A%26A...495..989S) source detection method and some first attempts to implement a wavelet and iterative source detection method.
+These need to be finished and tests / docs / command line tool added to make them work for end-users.
 
-Note that Gammapy is a very young project, and there's a lot to do, so other
-projects besides the ones mentioned below are possible if you contact us early
-and start the conversation about what your interested and skills are.
+You should be interested in image analysis and modeling / fitting as well as Poisson statistics.
+Depending on your interest this project could be more on the image analysis / modeling / fitting side or the Poisson statistics side (extend [gammapy.stats](https://gammapy.readthedocs.org/en/latest/stats/index.html) with methods like [Rolke (2001)](http://adsabs.harvard.edu/abs/2001NIMPA.458..745R) or [Spengler (2015)](http://adsabs.harvard.edu/abs/2015APh....67...70S).
 
+# Spectra
 
-# Mentoring
+For [gammapy.spectra](https://gammapy.readthedocs.org/en/latest/spectrum/index.html) you would start by 
+finishing the implementation of some basic container classes (counts spectrum, energy resolution, flux points). Then there's different options based on what you find interesting. E.g. you could implement forward-folding (see e.g. appendix A in [Piron (2001)](http://adsabs.harvard.edu/abs/2001A%26A...374..895P)) or unfolding methods (see e.g. [Albert (2007](http://adsabs.harvard.edu/abs/2007NIMPA.583..494A)) to reconstruct spectra or connect Gammapy to [naima](https://github.com/zblz/naima) to do likelihood fits with physical radiation models of gamma-ray data.
 
-For [Google summer of code
-(GSoC)](https://developers.google.com/open-source/gsoc/) 2015 we had one
-student, [Manuel](https://github.com/mapazarr), working on observation handling
-and background modeling (see [summary blog
-post](http://mapaz-gsoc2015-blog.blogspot.de/)) under the Astropy / PSF (Python
-software foundation) org. In the meantime the Gammapy project has grown (see
-stats on [OpenHub](https://www.openhub.net/p/gammapy)) and we've organised a
-workshop, [PyGamma15]((http://gammapy.github.io/PyGamma15/))in November 2015 in
-Heidelberg, Germany.
+While most of your work would be to implement well-defined methods that any good coder could do, you should be interested in gamma-ray astronomy and actually run your code on real Fermi Large Area Telescope and simulated Cherenkov telescope array data.
 
-For GSoC 2016, we'd like to participate again, and have capacity to mentor two
-students. [Christoph](https://github.com/cdeil) and
-[Johannes](https://github.com/joleroi) are available as mentors, and depending
-on the number of applications and the projects chosen, also
-[Axel](https://github.com/adonath) and others.
+# Background modeling
 
-It's not clear yet if for GSoC we'll be part of the Astropy / PSF org again, or,
-if their application as a mentoring org is successful, under the [OpenAstronomy
-org](https://github.com/OpenAstronomy/openastronomy/wiki/Organizations).
+There is already a student that will apply to work on [gammapy.background](https://gammapy.readthedocs.org/en/latest/background/index.html) ... please pick a different one.
 
-# Data analysis projects
-
-The following parts of Gammapy need work and are suitable for a GSoC project
-(i.e. reasonably self-contained, data structures and algorithms to implement
-more or less clear):
-
-* [Sky regions](https://gammapy.readthedocs.org/en/latest/region/index.html)
-* [Source detection](https://gammapy.readthedocs.org/en/latest/detect/index.html)
-* [Image processing](https://gammapy.readthedocs.org/en/latest/image/index.html)
-* [Fermi high-energy data analysis](http://fermi.gsfc.nasa.gov/ssc/)
-
-Depending on the project chosen, you should have basic skills and interest to learn more 
-in the following areas:
-
-* Coding: Scientific Python (Python, Numpy, Scipy, Astropy)
-* Some astronomy (e.g. sky coordinates) skills and algorithms (e.g. image analysis) skills needed, depending on project ... it helps if you're an Astronomy or physics or signal processing
-student.
-
-# Web app projects
-
-To browse and analyse the gamma-ray data currently we mostly use command line
-tools or write Python scripts that generate one or several plots. We would like
-to have web apps that allow for quicker and more interactive data browsing and
-analysis.
-
-Depending on the project chosen, this requires
-* writing Python in the back end
-* writing HTML and Javascript in the front end
-* much less astronomy or algorithms skills / interest than the data analysis projects.
-
-On the more Python-heavy side, we've started writing a [source catalog browser](https://github.com/gammapy/gammapy/tree/master/gammapy/scripts/catalog_browser)
-as well as a lower-level [data
-browser](https://github.com/gammapy/gammapy/tree/master/gammapy/scripts/data_browser)
-using [Flask](http://flask.pocoo.org/). Those two need a lot of work and we'd
-like to add more, e.g. a high-level analysis result web page, kind of a
-dashboard that will display all the relevant analysis results and maybe even be
-able to launch further Gammapy analyses in Python via the web interface.
-For data visualisation we're currently creating static [matplotlib](http://matplotlib.org/)
-images and displaying those as PNGs. This should be replaced by interactive
-images and plots using [Bokeh](http://bokeh.pydata.org/en/latest/) or
-astronomical web image viewers such as [JS9](https://github.com/ericmandel/js9)
-or [Aladin Lite](http://aladin.u-strasbg.fr/AladinLite/).
-Setting up tests for these web apps (using Flask test or Selenium) would
-also be highly valuable.
-
-If you're more interested in frontend web development, one thing we'd like to
-build is a web page that let's gamma-ray astronomer and the general public
-browse gamma-ray images, spectra and catalog data. The input data would be the
-[HESS survey images and
-catalog](https://www.mpi-hd.mpg.de/hfm/HESS/pages/home/som/2016/01/) (will be
-release soon) as well as the [Fermi
-catalogs](http://fermi.gsfc.nasa.gov/ssc/data/access/lat/4yr_catalog/) and
-[images](http://cdeil.github.io/slippy-astro-images/leaflet/) as well as other
-relevant astronomy catalogs
-([SNRCat](http://www.physics.umanitoba.ca/snr/SNRcat/)) and combine them into a
-modern web page to browse all the data. Similar to
-[TeVCat](http://tevcat.uchicago.edu/), but with more data and better data
-visualisation. The work required to create this would be HTML / Javascript on
-the frontend, and some Python scripting on the backend.
