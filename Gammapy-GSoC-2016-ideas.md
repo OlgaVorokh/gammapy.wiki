@@ -68,22 +68,44 @@ in the following areas:
 * Some astronomy (e.g. sky coordinates) skills and algorithms (e.g. image analysis) skills needed, depending on project ... it helps if you're an Astronomy or physics or signal processing
 student.
 
-# Web data visualisation projects
+# Web app projects
 
-If you know HTML, Javascript and Python web development (currently we're using
-Flask) and are interested in building tools for scientific data visualisation,
-exploration and interactive analysis, we need you! There's a few web apps we
-need to browse our gamma-ray data and analysis results, and also more mundane
-things as a low-level data browser for data quality control.
+To browse and analyse the gamma-ray data currently we mostly use command line
+tools or write Python scripts that generate one or several plots. We would like
+to have web apps that allow for quicker and more interactive data browsing and
+analysis.
 
-It's not clear yet which technologies to choose here. Options are Flask or
-Django as well as Bokeh in the Backend. For the frontend I don't know ... maybe
-Angular? There will probably also be astro-specific JS packages like
-[JS9](https://github.com/ericmandel/js9) or
-[visiomatic](https://github.com/astromatic/visiomatic) or
-[wcsjs](https://github.com/astrojs/wcsjs).
+Depending on the project chosen, this requires
+* writing Python in the back end
+* writing HTML and Javascript in the front end
+* much less astronomy or algorithms skills / interest than the data analysis projects.
 
-For this you don't need an astronomy background or gamma-ray astronomy knowledge
-(this is what we have), but you should be motivated to build web apps for
-astronomers or even to use them yourself to get some knowledge about gamma-ray
-astronomy.
+On the more Python-heavy side, we've started writing a [source catalog browser](https://github.com/gammapy/gammapy/tree/master/gammapy/scripts/catalog_browser)
+as well as a lower-level [data
+browser](https://github.com/gammapy/gammapy/tree/master/gammapy/scripts/data_browser)
+using [Flask](http://flask.pocoo.org/). Those two need a lot of work and we'd
+like to add more, e.g. a high-level analysis result web page, kind of a
+dashboard that will display all the relevant analysis results and maybe even be
+able to launch further Gammapy analyses in Python via the web interface.
+For data visualisation we're currently creating static [matplotlib](http://matplotlib.org/)
+images and displaying those as PNGs. This should be replaced by interactive
+images and plots using [Bokeh](http://bokeh.pydata.org/en/latest/) or
+astronomical web image viewers such as [JS9](https://github.com/ericmandel/js9)
+or [Aladin Lite](http://aladin.u-strasbg.fr/AladinLite/).
+Setting up tests for these web apps (using Flask test or Selenium) would
+also be highly valuable.
+
+If you're more interested in frontend web development, one thing we'd like to
+build is a web page that let's gamma-ray astronomer and the general public
+browse gamma-ray images, spectra and catalog data. The input data would be the
+[HESS survey images and
+catalog](https://www.mpi-hd.mpg.de/hfm/HESS/pages/home/som/2016/01/) (will be
+release soon) as well as the [Fermi
+catalogs](http://fermi.gsfc.nasa.gov/ssc/data/access/lat/4yr_catalog/) and
+[images](http://cdeil.github.io/slippy-astro-images/leaflet/) as well as other
+relevant astronomy catalogs
+([SNRCat](http://www.physics.umanitoba.ca/snr/SNRcat/)) and combine them into a
+modern web page to browse all the data. Similar to
+[TeVCat](http://tevcat.uchicago.edu/), but with more data and better data
+visualisation. The work required to create this would be HTML / Javascript on
+the frontend, and some Python scripting on the backend.
