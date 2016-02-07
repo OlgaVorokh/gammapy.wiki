@@ -96,7 +96,6 @@ but we would like to have more data and better data visualisation.
 
 * [Christoph](https://github.com/cdeil)
 * [Johannes](https://github.com/joleroi)
-* [Axel](https://github.com/adonath) 
 
 It is still unclear if we will be part of the Astropy / PSF org again, or
 under the [OpenAstronomy org](https://github.com/OpenAstronomy/openastronomy/wiki/Organizations),
