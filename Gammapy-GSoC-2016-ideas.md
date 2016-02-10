@@ -37,7 +37,7 @@ Note that Gammapy is a very young project, and there is a lot to do, so other
 projects besides the ones mentioned below are welcome if you contact us early
 and tell us what your interests and skills are.
 
-# Data analysis projects
+# Data analysis project
 
 The following parts of Gammapy need work and are suitable for a GSoC project
 (i.e. reasonably self-contained, data structures and algorithms to implement
@@ -54,7 +54,7 @@ more in the following areas:
 * Python (Numpy, Scipy, Astropy)
 * Astronomy (sky coordinates, image analysis, signal processing)
 
-# Web app projects
+# Web app project
 
 To browse and analyse gamma-ray data we currently use command line
 tools or write Python scripts that generate one or several plots. We would like
