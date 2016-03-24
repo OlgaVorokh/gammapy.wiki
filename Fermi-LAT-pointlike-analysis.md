@@ -11,9 +11,9 @@ pointlike isn't available on Github yet.
 
 For now, this is the way to install it:
 
-1. Use installer at  https://www.slac.stanford.edu/exp/glast/wb/test/ to get ST and pointlike (a 2 GB download that contains source and binaries, takes ~ 30 min on a very fast network).
+Use installer at  https://www.slac.stanford.edu/exp/glast/wb/test/ to get ST and pointlike (a 2 GB download that contains source and binaries, takes ~ 30 min on a very fast network).
 
-2. To set up ST and pointlike use this:
+To set up ST and pointlike use this:
 
 ```
 export GLAST=/Users/deil/software/Glast/
@@ -23,7 +23,7 @@ export INST_DIR=$BASE_DIR
 source $GLAST/ScienceTools-10-00-05/bin/mountainlion-x86_64-64bit-gcc44-Optimized/_setup.sh
 ```
 
-3. To check if the installation is OK, try this:
+To check if the installation is OK, try this:
 
 ```
 $GLAST_EXT/python/2.7.2-gl4/bin/python -c 'import skymaps'
