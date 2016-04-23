@@ -4,6 +4,8 @@ The first Gammapy coding sprint will take place at [MPIK Heidelberg](https://www
 
 This is an opportunity for the existing group of developers to meet and talk. We'll also do some project planning - features and timeline for 1.0, science verification, paper. Most of the time will be spent writing and discussing code in groups of two or three.
 
+If you want to work on Gammapy-related projects (e.g. Fermi-LAT analysis or SED modeling or ...), but not code on Gammapy directly, that's fine! Please do come and let's try to find ways to make the packages work together nicely.
+
 If you haven't contributed to Gammapy, but would like to apply it to your science analysis or start contributing, you are welcome! It's always best if people work on code that they need for their own science work. So if Gammapy is missing some feature you want, this coding sprint is a good opportunity to make it happen, together with Python and data analysis experts. (But note that this is a coding sprint, different from the [PyGamma15](http://gammapy.github.io/PyGamma15/) workshop we did last year, which was mostly focused on presentations and tutorials, not coding.)
 
 If you have any questions, please email the local organisers: [Christoph](https://github.com/cdeil), [Johannes](https://github.com/joleroi/), [Axel](https://github.com/adonath/).
