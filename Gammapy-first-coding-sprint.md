@@ -2,6 +2,10 @@
 
 The first Gammapy coding sprint will take place at [MPIK Heidelberg](https://www.mpi-hd.mpg.de/mpi/en/start/).
 
+If you have any questions, please email the local organisers: [Christoph](https://github.com/cdeil), [Johannes](https://github.com/joleroi/), [Axel](https://github.com/adonath/).
+
+# Dates
+
 If possible, we'll do one full week (Monday 9 am to Friday 3 pm).
 If several people can't travel to Heidelberg on Sunday, we can also start Monday after lunch ... let us know.
 
@@ -14,8 +18,6 @@ Options are:
 * July 4 - July 8
 
 There is also the possibility that we meet twice, with the first coding sprint focused on IACT analysis, and a second one in the week July 4 - July 8 on joint Fermi-LAT & IACT analysis. For that week in July it might even be possible for people from the US to come to Heidelberg, because the week after the [Gamma 2016](https://www.mpi-hd.mpg.de/hd2016/pages/news.php) conference takes place.
-
-If you have any questions, please email the local organisers: [Christoph](https://github.com/cdeil), [Johannes](https://github.com/joleroi/), [Axel](https://github.com/adonath/).
 
 # Participants
 
