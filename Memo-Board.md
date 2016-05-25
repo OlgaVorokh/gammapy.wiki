@@ -15,4 +15,4 @@ On this page will be published the important links which are connected with my p
 * [Move separation into skymap class and add unit test](https://github.com/gammapy/gammapy/pull/505)
 
 **Hangouts conversations logs:**
-* Some info and google-doc
+* [Notes May 22](https://docs.google.com/document/d/1tOH5HDZxnw--AqqY997Jsgr_9ChOhQJ4yCKS7kM68vE/edit)
