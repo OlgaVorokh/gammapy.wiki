@@ -13,6 +13,8 @@ On this page will be published the important links which are connected with my p
 * [Add tests for TS map image computation](https://github.com/gammapy/gammapy/pull/475)
 * [Add expected output files for TS map image computation](https://github.com/gammapy/gammapy-extra/pull/31)
 * [Move separation into skymap class and add unit test](https://github.com/gammapy/gammapy/pull/505)
+* [Delete solid_angle function and update all usages of it with help of SkyMap.solid_angle()](https://github.com/gammapy/gammapy/pull/538)
+* [Split SkyMap.read() into read() and read_hdu(image_hdu)](https://github.com/gammapy/gammapy/pull/537)
 
 **Hangouts conversations logs:**
 * [Notes May 22](https://docs.google.com/document/d/1tOH5HDZxnw--AqqY997Jsgr_9ChOhQJ4yCKS7kM68vE/edit)
