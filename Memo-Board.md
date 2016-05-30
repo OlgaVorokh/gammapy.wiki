@@ -18,3 +18,4 @@ On this page will be published the important links which are connected with my p
 
 **Hangouts conversations logs:**
 * [Notes May 22](https://docs.google.com/document/d/1tOH5HDZxnw--AqqY997Jsgr_9ChOhQJ4yCKS7kM68vE/edit)
+* [Notes May 30](https://docs.google.com/document/d/1O-unOljyIp8BrztuzjT2fWpxCFHkwzkD3Q05keYrVCI/edit)
