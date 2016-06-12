@@ -8,13 +8,7 @@ On this page will be published the important links which are connected with my p
 
 **Application form:** [page](https://github.com/astropy/astropy/wiki/GSoC-2016-Application-Olga-Vorokh:-Image-processing-and-source-detection-in-Gammapy)
 
-**Pull request links:**
-* [Fix and improvements to TS map tool](https://github.com/gammapy/gammapy/pull/456)
-* [Add tests for TS map image computation](https://github.com/gammapy/gammapy/pull/475)
-* [Add expected output files for TS map image computation](https://github.com/gammapy/gammapy-extra/pull/31)
-* [Move separation into skymap class and add unit test](https://github.com/gammapy/gammapy/pull/505)
-* [Delete solid_angle function and update all usages of it with help of SkyMap.solid_angle()](https://github.com/gammapy/gammapy/pull/538)
-* [Split SkyMap.read() into read() and read_hdu(image_hdu)](https://github.com/gammapy/gammapy/pull/537)
+**Pull request links:** [see all PRs](https://github.com/gammapy/gammapy/pulls?utf8=%E2%9C%93&q=is%3Apr+author%3AOlgaVorokh+)
 
 **Hangouts conversations logs:**
 * [Notes May 22](https://docs.google.com/document/d/1tOH5HDZxnw--AqqY997Jsgr_9ChOhQJ4yCKS7kM68vE/edit)
