@@ -17,4 +17,4 @@ On this page will be published the important links which are connected with my p
 * [Notes Coding sprint tasks July 4-8](https://docs.google.com/document/d/1toKMfw2_Mvx-KGQ52ElcrR3DF9wmdYFfyDXhK0OW87c/edit)
 * [Notes July 18](https://docs.google.com/document/d/10SlB3V_t0YwO5Exxf5uevQc1UrspcLc_DqGzWr4lxTY/edit)
 * [Notes July 25](https://docs.google.com/document/d/1u7OoiBPzJ5q44a1oCh3uqLpp6OKbctDP32X7jiDxEzI/edit#heading=h.renstfjxj5jl)
-* [Notes July 27](https://docs.google.com/document/d/1WeJi3v1tSY45zRB8fUy2Gfe98LzURcvW_io1U6VQlho/edit#)
+* [Notes August 1](https://docs.google.com/document/d/1nfKGBSdyC-V3Q6_OBQ4s0vh7jMbzcsJmVzZUf8oFvF4/edit)
