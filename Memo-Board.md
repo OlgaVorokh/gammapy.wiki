@@ -18,3 +18,5 @@ On this page will be published the important links which are connected with my p
 * [Notes July 18](https://docs.google.com/document/d/10SlB3V_t0YwO5Exxf5uevQc1UrspcLc_DqGzWr4lxTY/edit)
 * [Notes July 25](https://docs.google.com/document/d/1u7OoiBPzJ5q44a1oCh3uqLpp6OKbctDP32X7jiDxEzI/edit#heading=h.renstfjxj5jl)
 * [Notes August 1](https://docs.google.com/document/d/1nfKGBSdyC-V3Q6_OBQ4s0vh7jMbzcsJmVzZUf8oFvF4/edit)
+* [Notes August 8](https://docs.google.com/document/d/1-wsmKk4MLw1bxHBP9sohr8vvwplHMxoASoW62jmS_Ys/edit)
+* [Notes August 15](https://docs.google.com/document/d/1dq-Xw1DP6ozHaPrNGufR64WDKE6jcLP1uE1cTd3OPBk/edit#)
